@@ -1,0 +1,104 @@
+/* HomeLedger — a calm, ledger-like design: deep green, warm paper, one accent. */
+:root {
+  --ink: #1f2a24;
+  --muted: #5a6b60;
+  --line: #dfe6de;
+  --paper: #f7f5ef;
+  --card: #ffffff;
+  --green: #2f6f4f;
+  --green-soft: #e4efe7;
+  --red: #c25e4b;
+  --red-soft: #f7e6e2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.5;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.top { background: var(--green); color: #fff; padding: 18px 0 14px; }
+.brand { color: #fff; text-decoration: none; font-size: 28px; font-weight: 700; letter-spacing: 0.2px; }
+.tagline { margin: 2px 0 0; color: #cfe3d4; font-size: 15px; }
+.nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 6px; }
+.nav a {
+  text-decoration: none; color: var(--green); background: var(--card);
+  border: 1px solid var(--line); border-radius: 999px; padding: 7px 16px; font-size: 15px;
+}
+.nav a.on { background: var(--green); color: #fff; border-color: var(--green); }
+.hero { padding: 10px 0 4px; }
+.hero h1 { font-size: 30px; margin: 8px 0 4px; line-height: 1.2; }
+.hero p { color: var(--muted); margin: 0 0 6px; max-width: 760px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.stat-label { display: block; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; }
+.stat-value { display: block; font-size: 30px; line-height: 1.15; margin: 2px 0; }
+.stat-sub { display: block; font-size: 13px; color: var(--muted); }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin-bottom: 16px; }
+.panel h2 { font-size: 20px; margin: 0 0 10px; }
+.panel h3 { font-size: 17px; margin: 0 0 6px; }
+.muted { color: var(--muted); font-size: 14px; }
+.donut-wrap { text-align: center; }
+.legend { list-style: none; margin: 10px 0 0; padding: 0; columns: 2; column-gap: 24px; }
+.legend li { display: flex; align-items: center; gap: 7px; font-size: 14px; padding: 2px 0; break-inside: avoid; }
+.legend i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+.legend b { margin-left: auto; font-weight: 600; }
+.alerts { list-style: none; margin: 0; padding: 0; }
+.alerts li { background: var(--red-soft); border-radius: 8px; padding: 9px 12px; margin-bottom: 8px; font-size: 15px; }
+.btn {
+  display: inline-block; background: var(--green); color: #fff; text-decoration: none;
+  border: 0; border-radius: 8px; padding: 9px 16px; font-size: 15px; cursor: pointer; font-family: inherit;
+}
+.btn:hover { background: #26593f; }
+.goals-mini { list-style: none; margin: 0; padding: 0; }
+.goals-mini li { display: grid; grid-template-columns: 220px 1fr 220px; gap: 12px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.goals-mini li:first-child { border-top: 0; }
+.goals-mini b { text-align: right; font-size: 14px; }
+.bar { background: #e9ede8; border-radius: 999px; height: 10px; overflow: hidden; }
+.bar span { display: block; height: 100%; border-radius: 999px; }
+table.expenses { width: 100%; border-collapse: collapse; font-size: 15px; }
+table.expenses th, table.expenses td { padding: 9px 8px; border-top: 1px solid var(--line); text-align: left; vertical-align: middle; }
+table.expenses thead th { border-top: 0; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; }
+table.expenses tfoot td { font-weight: 700; background: var(--green-soft); }
+.dot { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 7px; }
+.over { color: var(--red); font-weight: 600; }
+.under { color: var(--green); }
+.mini { background: none; border: 1px solid var(--line); border-radius: 6px; padding: 4px 9px; font-size: 13px; cursor: pointer; font-family: inherit; color: var(--muted); }
+.mini:hover { border-color: var(--red); color: var(--red); }
+.filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.filter button { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; font-size: 14px; cursor: pointer; font-family: inherit; }
+.filter button.on { background: var(--green); color: #fff; border-color: var(--green); }
+form label { display: block; font-size: 14px; margin-bottom: 10px; }
+form input, form select {
+  display: block; width: 100%; margin-top: 4px; padding: 9px 10px; font-size: 15px;
+  border: 1px solid var(--line); border-radius: 8px; font-family: inherit; background: #fff;
+}
+.recent { list-style: none; margin: 0; padding: 0; }
+.recent li { display: grid; grid-template-columns: 64px 1fr auto auto auto; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.recent li:first-child { border-top: 0; }
+.recent .date { color: var(--muted); }
+.recent .cat { color: var(--muted); }
+.goals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 16px; }
+.goal { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+.goal-nums { font-size: 18px; margin: 6px 0; }
+.goal p { margin: 8px 0; }
+.rules { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 16px; }
+.rule { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+.rule-nums { font-size: 15px; }
+.tips li { margin-bottom: 10px; }
+.foot { border-top: 1px solid var(--line); margin-top: 26px; padding: 18px 0 30px; color: var(--muted); font-size: 14px; }
+
+@media (max-width: 860px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .cols, .goals, .rules { grid-template-columns: 1fr; }
+  .goals-mini li { grid-template-columns: 1fr; gap: 4px; }
+  .goals-mini b { text-align: left; }
+  .hero h1 { font-size: 24px; }
+  .recent li { grid-template-columns: 52px 1fr auto; }
+  .recent .cat { display: none; }
+  table.expenses { font-size: 13px; }
+  table.expenses th:nth-child(5), table.expenses td:nth-child(5) { display: none; }
+}
