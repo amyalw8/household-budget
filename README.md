@@ -9,12 +9,21 @@ A working household budget site for one real family: the Rivera household's
 November 2026 plan, their actual spending so far, three savings goals, and
 the 50/30/20 rule worked out with their own numbers.
 
-- **Dashboard** — take-home pay $6,850, spent $5,790, $1,060 left to save;
-  a donut of spending by category and a six-month spending trend.
+- **Dashboard** — take-home pay $6,850, spent $5,790, $1,035 left to save
+  (15.1% savings rate, $25 under plan); a donut of spending by category and
+  a six-month spending trend.
 - **Expenses** — every category with planned vs. spent, over/under plan, and
-  a form to add an expense (every total on the site updates at once).
+  a form to add an expense (every total on the site updates at once);
+  removing a category really removes it, and everything is saved in the
+  browser so it survives a reload.
+- **Bills** — the six recurring bills inside November's spending ($3,731 of
+  the $5,790), with due dates, paydays, and paid/unpaid toggles that move
+  the totals.
 - **Goals** — emergency fund, family vacation, and a car down payment, each
   with a progress bar, months left, and a one-click $50 contribution.
+- **Insights** — November vs October, category by category ($70 less than
+  October), the biggest movers, and the one move that would put the month
+  $82 better.
 - **50/30/20 guide** — the rule compared against this household's real
   split (needs 71.5%, wants 13.4%, saving 15.1%), plus five tips that
   actually work for them.
