@@ -45,6 +45,47 @@ export const MONTHLY_SPENDING = [
 ];
 // Six-month average: $5,840. August is the peak: back-to-school costs.
 
+// October 2026, what the same categories actually cost the month before.
+// The per-category figures add up to October's $5,860 total above, so the
+// Insights page can compare November against October line by line.
+export const OCTOBER = [
+  { id: 'mortgage', actual: 1850 },
+  { id: 'utilities', actual: 318 },
+  { id: 'groceries', actual: 755 },
+  { id: 'transport', actual: 488 },
+  { id: 'childcare', actual: 900 },
+  { id: 'insurance', actual: 410 },
+  { id: 'health', actual: 201 },
+  { id: 'dining', actual: 302 },
+  { id: 'entertainment', actual: 171 },
+  { id: 'subscriptions', actual: 65 },
+  { id: 'clothing', actual: 148 },
+  { id: 'personal', actual: 166 },
+  { id: 'misc', actual: 86 },
+];
+// October total: $5,860. November so far: $5,790 — $70 less than October.
+
+// The recurring bills inside November's spending. Amounts match the
+// categories above (mortgage $1,850, childcare $900, insurance $410,
+// utilities $342, subscriptions $65, streaming $164): the six bills total
+// $3,731 of the $5,790 spent so far, the rest is day-to-day spending.
+// status: 'paid' or 'scheduled'. Only the streaming renewal is still to come.
+export const BILLS = [
+  { id: 'mortgage', name: 'Mortgage', amount: 1850, due: 'Nov 1', method: 'Autopay', status: 'paid' },
+  { id: 'childcare', name: 'After-school care', amount: 900, due: 'Nov 1', method: 'Autopay', status: 'paid' },
+  { id: 'insurance', name: 'Home & auto insurance', amount: 410, due: 'Nov 10', method: 'Autopay', status: 'paid' },
+  { id: 'subscriptions', name: 'Subscriptions', amount: 65, due: 'Nov 12', method: 'Autopay', status: 'paid' },
+  { id: 'utilities', name: 'Utilities', amount: 342, due: 'Nov 15', method: 'Manual', status: 'paid' },
+  { id: 'entertainment', name: 'Streaming services', amount: 164, due: 'Nov 28', method: 'Autopay', status: 'scheduled' },
+];
+// Paid so far: $3,567. Still scheduled: $164.
+
+export const PAYDAYS = [
+  { who: 'Maya Rivera', when: '1st and 15th', amount: 2100 },
+  { who: 'Dan Rivera', when: '7th and 21st', amount: 1325 },
+];
+// $2,100 + $2,100 + $1,325 + $1,325 = $6,850 take-home pay.
+
 export const GOALS = [
   {
     id: 'emergency',
@@ -122,8 +163,8 @@ export const TIPS = [
     text: 'Groceries came in $22 under plan this month. A single list, one trip a week, and no mid-week top-ups cut the Riveras\u2019 grocery bill by about $90 a month.',
   },
   {
-    title: 'Cap the two leakiest taps',
-    text: 'Dining out (+$28) and car costs (+$32) are the only categories over plan. A $200 monthly dining cap and one fewer takeout night a week would close both gaps.',
+    title: 'Cap the four leakiest taps',
+    text: 'Dining out (+$28), car costs (+$32), utilities (+$22) and personal care (+$18) are the four categories over plan. A $200 monthly dining cap and one fewer takeout night a week would close the biggest gap.',
   },
   {
     title: 'Revisit childcare in September',
