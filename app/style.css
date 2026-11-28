@@ -92,6 +92,7 @@ form input, form select {
 .foot { border-top: 1px solid var(--line); margin-top: 26px; padding: 18px 0 30px; color: var(--muted); font-size: 14px; }
 
 @media (max-width: 860px) {
+  .panel { overflow-x: auto; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .cols, .goals, .rules { grid-template-columns: 1fr; }
   .goals-mini li { grid-template-columns: 1fr; gap: 4px; }
